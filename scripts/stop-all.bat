@@ -1,0 +1,23 @@
+@echo off
+echo Stopping All Services...
+
+echo Stopping Discovery Service (8761)...
+for /f "tokens=5" %%a in ('netstat -aon ^| find ":8761" ^| find "LISTENING"') do taskkill /f /pid %%a
+
+echo Stopping Config Service (8888)...
+for /f "tokens=5" %%a in ('netstat -aon ^| find ":8888" ^| find "LISTENING"') do taskkill /f /pid %%a
+
+echo Stopping Gateway Service (8081)...
+for /f "tokens=5" %%a in ('netstat -aon ^| find ":8081" ^| find "LISTENING"') do taskkill /f /pid %%a
+
+echo Stopping User Service (8082)...
+for /f "tokens=5" %%a in ('netstat -aon ^| find ":8082" ^| find "LISTENING"') do taskkill /f /pid %%a
+
+echo Stopping Club Service (8083)...
+for /f "tokens=5" %%a in ('netstat -aon ^| find ":8083" ^| find "LISTENING"') do taskkill /f /pid %%a
+
+echo Stopping Event Service (8084)...
+for /f "tokens=5" %%a in ('netstat -aon ^| find ":8084" ^| find "LISTENING"') do taskkill /f /pid %%a
+
+echo All services stopped.
+pause

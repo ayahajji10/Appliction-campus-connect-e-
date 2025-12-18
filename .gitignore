@@ -1,0 +1,48 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.classpath
+.project
+.settings/
+bin/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Spring Boot
+application-local.yml
+application-dev.yml
+
+
+
+
+# Frontend (Node/Next.js)
+campus-connecte-frontend/node_modules/
+campus-connecte-frontend/.next/
+campus-connecte-frontend/out/
+campus-connecte-frontend/build/
+campus-connecte-frontend/.env
+campus-connecte-frontend/.env.local
+campus-connecte-frontend/npm-debug.log*
+campus-connecte-frontend/yarn-debug.log*
+campus-connecte-frontend/yarn-error.log*
